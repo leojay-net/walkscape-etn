@@ -1,0 +1,9 @@
+{
+  "contractAddress": "0XBA9D85B720966B41D05310F235576891C85221D0",
+  "network": "Electroneum Testnet",
+  "rpcUrl": "https://rpc.ankr.com/electroneum_testnet",
+  "chainId": 5201420,
+  "deployedAt": "2025-08-19T02:11:46Z",
+  "adminAddress": "0xBBe238A43b5E310dE976b0c0EA5264B13BE84bCB",
+  "transactionHash": "0x30490c29c511d6dd18a9aeed92fdad3343ae8a2a000b826c7dc9356b9c4e4b60"
+}
